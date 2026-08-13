@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Cart</title>
+
+    <link rel="stylesheet" href="cart.css">
+
+</head>
+
+
+<body>
+
+    <!-- ================= CART PAGE ================= -->
+
+    <div class="cart-page">
+
+
+        <!-- Back Button -->
+
+        <a href="index.html" class="back-btn">
+            ← Back to Menu
+        </a>
+
+
+        <!-- Title -->
+
+        <h1 class="cart-title">
+            Your Cart
+        </h1>
+
+
+        <!-- Main Cart -->
+
+        <div class="cart-container">
+
+
+            <!-- ================= PRODUCTS ================= -->
+
+            <div class="cart-products">
+
+                <h2>
+                    Your Order
+                </h2>
+
+
+                <!--
+                    cart.js will put products here
+                -->
+
+                <div id="cart-items">
+
+                </div>
+
+            </div>
+
+
+
+            <!-- ================= ORDER SUMMARY ================= -->
+
+            <div class="order-summary">
+
+                <h2>
+                    Order Summary
+                </h2>
+
+
+                <!-- Subtotal -->
+
+                <div class="price-row">
+
+                    <span>
+                        Subtotal
+                    </span>
+
+                    <span>
+                        <span id="cart-subtotal">0</span> EGP
+                    </span>
+
+                </div>
+
+
+                <!-- Discount -->
+
+                <div class="discount">
+
+                    <label for="discount-code">
+                        Discount Code
+                    </label>
+
+
+                    <div class="discount-box">
+
+                        <input
+                            type="text"
+                            id="discount-code"
+                            placeholder="Enter discount code">
+
+
+                        <button id="apply-discount">
+                            Apply
+                        </button>
+
+                    </div>
+
+
+                    <p id="discount-message"></p>
+
+                </div>
+
+
+                <!-- Discount Amount -->
+
+                <div class="price-row">
+
+                    <span>
+                        Discount
+                    </span>
+
+                    <span>
+                        - <span id="discount-amount">0</span> EGP
+                    </span>
+
+                </div>
+
+
+                <!-- Total -->
+
+                <div class="total-row">
+
+                    <span>
+                        Total
+                    </span>
+
+                    <span>
+                        <span id="cart-total">0</span> EGP
+                    </span>
+
+                </div>
+
+
+                <!-- Payment Button -->
+
+                <button
+                    class="payment-btn"
+                    id="payment-btn">
+
+                    Proceed to Payment →
+
+                </button>
+
+
+                
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- ================= JAVASCRIPT ================= -->
+
+    <script src="cart.js"></script>
+
+</body>
+
+
+</html>

@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Payment - Matcha House</title>
+
+    <link rel="stylesheet" href="payment.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+
+<body>
+
+
+    <!-- ================= PAYMENT PAGE ================= -->
+
+    <div class="payment-page">
+
+
+        <!-- Back Button -->
+
+        <a href="cart.html" class="back-btn">
+            ← Back to Cart
+        </a>
+
+
+        <!-- Title -->
+
+        <h1 class="payment-title">
+            Payment
+        </h1>
+
+
+        <div class="payment-container">
+
+
+            <!-- ================= PAYMENT METHODS ================= -->
+
+            <div class="payment-box">
+
+                <h2>
+                    Choose Payment Method
+                </h2>
+
+
+                <!-- CASH -->
+
+                <label class="payment-option">
+
+                    <input type="radio" name="payment" value="cash">
+
+                    <div class="payment-content">
+
+                        <div class="payment-icon">
+
+                            <i class="fa-solid fa-money-bill-wave"></i>
+
+                        </div>
+
+                        <div>
+
+                            <h3>
+                                Cash
+                            </h3>
+
+                            <p>
+                                Pay when your order arrives
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </label>
+
+
+
+                <!-- VISA -->
+
+                <label class="payment-option">
+
+                    <input type="radio" name="payment" value="visa">
+
+                    <div class="payment-content">
+
+                        <div class="payment-icon">
+
+                            <i class="fa-brands fa-cc-visa"></i>
+
+                        </div>
+
+                        <div>
+
+                            <h3>
+                                Visa / Mastercard
+                            </h3>
+
+                            <p>
+                                Pay securely by card
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </label>
+
+
+
+                <!-- APPLE PAY -->
+
+                <label class="payment-option">
+
+                    <input type="radio" name="payment" value="applepay">
+
+                    <div class="payment-content">
+
+                        <div class="payment-icon">
+
+                            <i class="fa-brands fa-apple-pay"></i>
+
+                        </div>
+
+                        <div>
+
+                            <h3>
+                                Apple Pay
+                            </h3>
+
+                            <p>
+                                Pay quickly with Apple Pay
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </label>
+
+
+                <!-- Error Message -->
+
+                <p id="payment-message"></p>
+
+
+                <!-- Confirm Button -->
+
+                <button id="confirm-order" class="confirm-btn">
+
+                    Confirm Order
+
+                </button>
+
+
+            </div>
+
+
+
+            <!-- ================= ORDER SUMMARY ================= -->
+
+            <div class="payment-summary">
+
+                <h2>
+                    Your Order
+                </h2>
+
+
+                <div class="summary-row">
+
+                    <span>
+                        Order Total
+                    </span>
+
+                    <span>
+                        <span id="payment-total">0</span> EGP
+                    </span>
+
+                </div>
+
+
+                <div class="summary-row">
+
+                    <span>
+                        Payment Method
+                    </span>
+
+                    <span id="selected-payment">
+                        Not selected
+                    </span>
+
+                </div>
+
+
+            </div>
+
+
+        </div>
+
+
+
+        <!-- ================= ORDER SUCCESS ================= -->
+
+        <div id="order-success" class="order-success">
+
+            <div class="success-icon">
+
+                <i class="fa-solid fa-check"></i>
+
+            </div>
+
+
+            <h2>
+                Your Order Is On The Way! 🎉
+            </h2>
+
+
+            <p>
+                Thank you for ordering from Matcha House.
+            </p>
+
+
+            <p>
+                Your order has been confirmed and is being prepared.
+            </p>
+
+
+            <a href="index.html" class="home-btn">
+
+                Back to Menu
+
+            </a>
+
+        </div>
+
+
+    </div>
+
+
+    <!-- ================= JAVASCRIPT ================= -->
+
+    <script src="payment.js"></script>
+
+</body>
+
+</html>

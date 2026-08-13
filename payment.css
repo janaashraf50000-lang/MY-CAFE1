@@ -1,0 +1,593 @@
+/* ==========================================
+   GENERAL
+========================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f7f5ee;
+    color: #35452b;
+}
+
+
+/* ==========================================
+   PAYMENT PAGE
+========================================== */
+
+.payment-page {
+    width: 90%;
+    max-width: 1100px;
+
+    margin: auto;
+
+    padding: 40px 0 70px;
+
+    min-height: 100vh;
+}
+
+
+/* ==========================================
+   BACK BUTTON
+========================================== */
+
+.back-btn {
+    display: inline-block;
+
+    text-decoration: none;
+
+    color: #35452b;
+
+    font-size: 17px;
+
+    font-weight: bold;
+
+    margin-bottom: 30px;
+
+    transition: 0.3s;
+}
+
+.back-btn:hover {
+    color: #8a9a5b;
+
+    transform: translateX(-5px);
+}
+
+
+/* ==========================================
+   TITLE
+========================================== */
+
+.payment-title {
+    text-align: center;
+
+    font-size: 40px;
+
+    color: #35452b;
+
+    margin-bottom: 45px;
+}
+
+.payment-title::after {
+    content: "";
+
+    display: block;
+
+    width: 70px;
+
+    height: 4px;
+
+    background-color: #8a9a5b;
+
+    border-radius: 10px;
+
+    margin: 12px auto 0;
+}
+
+
+/* ==========================================
+   MAIN CONTAINER
+========================================== */
+
+.payment-container {
+    display: grid;
+
+    grid-template-columns: 1fr 350px;
+
+    gap: 30px;
+
+    align-items: start;
+}
+
+
+/* ==========================================
+   PAYMENT BOX
+========================================== */
+
+.payment-box {
+    background-color: white;
+
+    padding: 30px;
+
+    border-radius: 18px;
+
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+
+    border: 1px solid #e5e8dc;
+}
+
+.payment-box h2 {
+    font-size: 24px;
+
+    color: #35452b;
+
+    margin-bottom: 25px;
+}
+
+
+/* ==========================================
+   PAYMENT OPTION
+========================================== */
+
+.payment-option {
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+    padding: 18px;
+
+    margin-bottom: 15px;
+
+    border: 2px solid #e3e7d9;
+
+    border-radius: 12px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+
+    background-color: #fcfcf9;
+}
+
+
+/* Radio button */
+
+.payment-option input {
+    width: 19px;
+
+    height: 19px;
+
+    accent-color: #8a9a5b;
+
+    cursor: pointer;
+
+    flex-shrink: 0;
+}
+
+
+/* When option is hovered */
+
+.payment-option:hover {
+    border-color: #8a9a5b;
+
+    background-color: #f7f9f0;
+}
+
+
+/* ==========================================
+   PAYMENT CONTENT
+========================================== */
+
+.payment-content {
+    display: flex;
+
+    align-items: center;
+
+    gap: 18px;
+
+    flex: 1;
+}
+
+
+/* ==========================================
+   PAYMENT ICON
+========================================== */
+
+.payment-icon {
+    width: 55px;
+
+    height: 55px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 12px;
+
+    background-color: #edf1e3;
+
+    color: #8a9a5b;
+
+    font-size: 28px;
+
+    flex-shrink: 0;
+}
+
+
+/* ==========================================
+   PAYMENT TEXT
+========================================== */
+
+.payment-content h3 {
+    font-size: 18px;
+
+    color: #35452b;
+
+    margin-bottom: 6px;
+}
+
+.payment-content p {
+    font-size: 14px;
+
+    color: #777;
+
+    line-height: 1.4;
+}
+
+
+/* ==========================================
+   SELECTED PAYMENT
+========================================== */
+
+.payment-option:has(input:checked) {
+    border-color: #8a9a5b;
+
+    background-color: #f1f5e8;
+
+    box-shadow: 0 3px 10px rgba(138, 154, 91, 0.15);
+}
+
+.payment-option:has(input:checked) .payment-icon {
+    background-color: #8a9a5b;
+
+    color: white;
+}
+
+
+/* ==========================================
+   PAYMENT MESSAGE
+========================================== */
+
+#payment-message {
+    text-align: center;
+
+    min-height: 20px;
+
+    margin: 15px 0;
+
+    font-size: 14px;
+
+    color: #b85c5c;
+}
+
+
+/* ==========================================
+   CONFIRM BUTTON
+========================================== */
+
+.confirm-btn {
+    width: 100%;
+
+    padding: 15px;
+
+    border: none;
+
+    border-radius: 10px;
+
+    background-color: #8a9a5b;
+
+    color: white;
+
+    font-size: 17px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.confirm-btn:hover {
+    background-color: #687943;
+
+    transform: translateY(-2px);
+
+    box-shadow: 0 5px 12px rgba(53, 69, 43, 0.2);
+}
+
+
+/* ==========================================
+   ORDER SUMMARY
+========================================== */
+
+.payment-summary {
+    background-color: white;
+
+    padding: 28px;
+
+    border-radius: 18px;
+
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+
+    border: 1px solid #e5e8dc;
+
+    position: sticky;
+
+    top: 25px;
+}
+
+.payment-summary h2 {
+    font-size: 24px;
+
+    color: #35452b;
+
+    margin-bottom: 25px;
+
+    padding-bottom: 18px;
+
+    border-bottom: 1px solid #e5e8dc;
+}
+
+
+/* ==========================================
+   SUMMARY ROW
+========================================== */
+
+.summary-row {
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    gap: 15px;
+
+    padding: 15px 0;
+
+    border-bottom: 1px solid #eef0e9;
+
+    font-size: 16px;
+
+    color: #555;
+}
+
+.summary-row:last-child {
+    border-bottom: none;
+}
+
+.summary-row span:last-child {
+    color: #35452b;
+
+    font-weight: bold;
+
+    text-align: right;
+}
+
+#payment-total {
+    color: #8a9a5b;
+}
+
+
+/* ==========================================
+   ORDER SUCCESS
+========================================== */
+
+.order-success {
+    display: none;
+
+    width: 100%;
+
+    max-width: 650px;
+
+    margin: 50px auto 0;
+
+    padding: 45px 30px;
+
+    background-color: white;
+
+    border-radius: 20px;
+
+    text-align: center;
+
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.1);
+
+    border: 1px solid #e5e8dc;
+}
+
+
+/* ==========================================
+   SUCCESS ICON
+========================================== */
+
+.success-icon {
+    width: 75px;
+
+    height: 75px;
+
+    margin: 0 auto 20px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background-color: #8a9a5b;
+
+    color: white;
+
+    font-size: 35px;
+
+    animation: successPop 0.5s ease;
+}
+
+
+@keyframes successPop {
+
+    0% {
+        transform: scale(0);
+    }
+
+    70% {
+        transform: scale(1.1);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+
+}
+
+
+/* ==========================================
+   SUCCESS TEXT
+========================================== */
+
+.order-success h2 {
+    font-size: 28px;
+
+    color: #35452b;
+
+    margin-bottom: 15px;
+}
+
+.order-success p {
+    color: #777;
+
+    font-size: 15px;
+
+    line-height: 1.7;
+
+    margin-bottom: 5px;
+}
+
+
+/* ==========================================
+   BACK TO MENU BUTTON
+========================================== */
+
+.home-btn {
+    display: inline-block;
+
+    margin-top: 25px;
+
+    padding: 13px 30px;
+
+    background-color: #8a9a5b;
+
+    color: white;
+
+    text-decoration: none;
+
+    border-radius: 10px;
+
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+.home-btn:hover {
+    background-color: #687943;
+
+    transform: translateY(-2px);
+}
+
+
+/* ==========================================
+   TABLET
+========================================== */
+
+@media (max-width: 850px) {
+
+    .payment-container {
+        grid-template-columns: 1fr;
+    }
+
+    .payment-summary {
+        position: static;
+    }
+
+}
+
+
+/* ==========================================
+   MOBILE
+========================================== */
+
+@media (max-width: 600px) {
+
+    .payment-page {
+        width: 92%;
+
+        padding-top: 25px;
+    }
+
+    .payment-title {
+        font-size: 30px;
+
+        margin-bottom: 30px;
+    }
+
+    .payment-box {
+        padding: 20px;
+    }
+
+    .payment-summary {
+        padding: 20px;
+    }
+
+    .payment-option {
+        padding: 14px;
+
+        gap: 10px;
+    }
+
+    .payment-content {
+        gap: 12px;
+    }
+
+    .payment-icon {
+        width: 45px;
+
+        height: 45px;
+
+        font-size: 22px;
+    }
+
+    .payment-content h3 {
+        font-size: 16px;
+    }
+
+    .payment-content p {
+        font-size: 12px;
+    }
+
+    .order-success {
+        padding: 35px 20px;
+    }
+
+    .order-success h2 {
+        font-size: 23px;
+    }
+
+}
